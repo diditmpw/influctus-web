@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MOTOREV</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.7;
+            color: #333;
+        }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #e0e0e0; padding-bottom: 10px; }
+        h2 { color: #2c5282; margin-top: 32px; }
+        .last-updated { color: #666; font-style: italic; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .highlight { background: #f0f7ff; padding: 16px; border-radius: 8px; border-left: 4px solid #2c5282; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for MOTOREV</h1>
+    <p class="last-updated">Last updated: June 28, 2026</p>
+
+    <div class="highlight">
+        <strong>TL;DR:</strong> MOTOREV uses your device's motion sensors (accelerometer, gyroscope) and GPS location to synthesize engine sound in real-time. All sensor data is processed entirely on your device — we do not collect, store, or transmit any personal data to our servers.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>MOTOREV ("the App") is developed by Influctus ("we", "us", "our"). This privacy policy explains how we handle information when you use our Android application available on Google Play.</p>
+
+    <h2>2. Data Collection</h2>
+    <p><strong>We do not collect, store, or transmit any personal data to our servers.</strong></p>
+    <p>The App accesses the following device data solely for real-time, on-device processing:</p>
+    <ul>
+        <li><strong>Accelerometer data:</strong> Used to detect device movement and control engine throttle. Processed in real-time and never stored or transmitted.</li>
+        <li><strong>Gyroscope data:</strong> Used to detect device rotation and refine throttle input. Processed in real-time and never stored or transmitted.</li>
+        <li><strong>GPS location (fine and coarse):</strong> Used to determine vehicle speed for speed-based throttle control. Location data is accessed only while the engine is running and is never stored, logged, or transmitted.</li>
+        <li><strong>Audio output:</strong> Engine sound is synthesized entirely on-device using procedural audio generation. No audio is recorded or transmitted.</li>
+    </ul>
+    <p>All sensor data is <strong>ephemeral</strong> — it is read, used immediately for sound synthesis, and then discarded. No sensor data is persisted, cached, or sent to any external server.</p>
+
+    <h2>3. Local Data Storage</h2>
+    <p>The App stores the following data locally on your device using Android's standard SharedPreferences:</p>
+    <ul>
+        <li><strong>User preferences:</strong> Sensor sensitivity settings, RPM range configuration, and other app settings you customize.</li>
+    </ul>
+    <p>This data remains only on your device and is never transmitted to us or any third party. You can clear this data at any time by clearing the App's data in your device settings.</p>
+
+    <h2>4. Advertising</h2>
+    <p>The App uses Google AdMob to display advertisements. AdMob may collect certain device information for ad targeting and measurement, including:</p>
+    <ul>
+        <li>Advertising ID (for personalized ads)</li>
+        <li>Device model and OS version</li>
+        <li>IP address</li>
+        <li>App activity data for ad performance measurement</li>
+    </ul>
+    <p>You can opt out of personalized advertising by resetting your advertising ID in your device settings under <strong>Settings &gt; Google &gt; Ads</strong>.</p>
+    <p>For more information about Google AdMob's data practices, please visit <a href="https://support.google.com/admob/answer/6122698" target="_blank" rel="noopener">Google AdMob's privacy policy</a>.</p>
+
+    <h2>5. Permissions</h2>
+    <p>The App requests the following permissions on your device:</p>
+    <ul>
+        <li><strong>Location (Fine &amp; Coarse):</strong> Used to determine your speed via GPS for speed-based throttle control. Location is only accessed while the engine is actively running and you have enabled GPS throttle mode.</li>
+        <li><strong>Wake Lock:</strong> Keeps the screen on while the engine is running to prevent audio interruption.</li>
+        <li><strong>Foreground Service (Media Playback):</strong> Allows the engine audio and sensor processing to continue when the app is minimized or the screen is off.</li>
+        <li><strong>Post Notifications:</strong> Required on Android 13+ to show the foreground service notification that indicates the engine is running in the background. This notification can be dismissed but is required by Android for background audio services.</li>
+    </ul>
+    <p>The App does <strong>not</strong> request permissions for: camera, microphone, contacts, SMS, phone, calendar, storage, or any other sensitive data.</p>
+
+    <h2>6. Third-Party Services</h2>
+    <p>The App uses the following third-party libraries and SDKs:</p>
+    <ul>
+        <li><strong>sensors_plus:</strong> Reads accelerometer and gyroscope sensor data. All data stays on-device. <a href="https://pub.dev/packages/sensors_plus" target="_blank" rel="noopener">sensors_plus on pub.dev</a></li>
+        <li><strong>geolocator:</strong> Accesses device GPS for speed determination. Location data is processed on-device only and never transmitted. <a href="https://pub.dev/packages/geolocator" target="_blank" rel="noopener">geolocator on pub.dev</a></li>
+        <li><strong>flutter_soloud (SoLoud):</strong> Procedural audio synthesis engine. Generates all engine sounds locally on-device. No audio data is recorded or transmitted. <a href="https://pub.dev/packages/flutter_soloud" target="_blank" rel="noopener">flutter_soloud on pub.dev</a></li>
+        <li><strong>Google Mobile Ads SDK (AdMob):</strong> Displays advertisements. May collect device info as described in Section 4. <a href="https://support.google.com/admob/answer/6122698" target="_blank" rel="noopener">AdMob Privacy Policy</a></li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>The App is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided personal information to us, please contact us and we will take steps to remove such information.</p>
+
+    <h2>8. Data Retention</h2>
+    <p>Since we do not collect or store any personal data on our servers, there is no data retention concern. All sensor data is processed ephemerally in real-time and immediately discarded. Local preferences stored on your device can be cleared at any time by clearing the App's data in your device settings.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have questions or concerns about this privacy policy, please contact us at:</p>
+    <ul>
+        <li>Email: <a href="mailto:contact@influctus.com">contact@influctus.com</a></li>
+        <li>Website: <a href="https://influctus.com" target="_blank" rel="noopener">influctus.com</a></li>
+    </ul>
+</body>
+</html>
